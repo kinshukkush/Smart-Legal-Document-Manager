@@ -1,0 +1,76 @@
+# =============================================================================
+#  Smart Legal Document Manager — .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------
+# SECRETS — never commit these
+# -----------------------------------------------------------------------
+.env
+*.env
+.env.*
+!.env.example          # The example template IS safe to commit
+project-explanation.md # Personal notes — never commit
+
+# -----------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# pytest / testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy / type-checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# -----------------------------------------------------------------------
+# IDEs & editors
+# -----------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# -----------------------------------------------------------------------
+# Logs & runtime files
+# -----------------------------------------------------------------------
+*.log
+*.pid
+*.seed
+*.pot
+*.mo
+
+# -----------------------------------------------------------------------
+# OS-generated
+# -----------------------------------------------------------------------
+Desktop.ini
+ehthumbs.db

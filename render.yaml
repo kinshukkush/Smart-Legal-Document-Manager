@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: smart-legal-doc-manager
+    runtime: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      # Set these in the Render dashboard — do NOT hard-code values here.
+      # render.yaml is committed to Git, so secrets must stay out of it.
+      - key: MONGO_URI
+        sync: false        # Render will prompt you to enter the value in the dashboard
+      - key: DATABASE_NAME
+        value: smart_legal_db
+      - key: PYTHON_VERSION
+        value: "3.11.0"
